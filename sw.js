@@ -1,6 +1,6 @@
 // Guarda a página inteira no celular. A montagem preenche a versão e a lista de arquivos.
-const CAIXA = 'visita-48f3d360ae9a';
-const ARQUIVOS = ["assets/index-BFx-JSoY.css","assets/index-UQBq73E4.js","assets/web-Cj4Ln5e_.js","assets/web-CwSLxNsr.js","assets/web-DyBhJ8O5.js","icone-180.png","icone-192.png","icone-512.png","index.html","manifest.webmanifest"];
+const CAIXA = 'visita-a16f8c3ea70a';
+const ARQUIVOS = ["assets/index-BFx-JSoY.css","assets/index-DGIcdx37.js","assets/web-B9zV5ysY.js","assets/web-BBejR-sm.js","assets/web-CRKFjJNj.js","icone-180.png","icone-192.png","icone-512.png","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CAIXA).then((c) => c.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' })))));
